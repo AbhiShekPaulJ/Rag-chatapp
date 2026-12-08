@@ -26,3 +26,14 @@ python3 generate_lab_catalog.py
 ## Reporting issues
 
 If you encounter any problems in the exercises, please report them as **issues** in this repo.
+
+## GitHub Workflow Practice
+
+This repository is being used to practice professional GitHub workflows.
+
+Topics:
+- Branching
+- Pull Requests
+- Code Reviews
+- Approvals
+- Merging
